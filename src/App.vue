@@ -119,6 +119,7 @@ const startDraw = () => {
       <div class="spinner"></div>
     </div>
     <template v-else>
+      <a href="https://github.com/aquamarine5/PizzaHutBirthdayLottery" target="_blank" class="rules-link">活动规则</a>
       <h1 class="title">必胜客冬日有礼</h1>
 
       <div class="wheel-container">
@@ -283,5 +284,19 @@ const startDraw = () => {
   font-size: 20px;
   font-weight: bold;
   color: #E31837;
+}
+
+.rules-link {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  color: #E31837;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 5px 10px;
+  border-radius: 15px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 </style>
